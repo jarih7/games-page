@@ -41,10 +41,8 @@
     .section-note { margin: 0; color: var(--muted); font-size: .92rem; }
     .games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
     .card { display: flex; flex-direction: column; min-height: 295px; padding: 26px; border: 1px solid var(--line); border-radius: 20px; background: linear-gradient(145deg, #ffffff08, transparent 55%), var(--surface); }
-    .game-mark { display: grid; place-items: center; width: 58px; height: 58px; margin-bottom: 25px; border-radius: 16px; background: var(--surface-raised); font-size: 1.8rem; }
-    .game-mark img { width: 58px; height: 58px; display: block; border-radius: 16px; image-rendering: pixelated; }
-    .card:nth-child(1) .game-mark { color: var(--accent); }
-    .card:nth-child(2) .game-mark { color: var(--accent-2); }
+    .game-mark { display: grid; place-items: center; width: 58px; height: 58px; margin-bottom: 25px; border-radius: 16px; background: var(--surface-raised); overflow: hidden; }
+    .game-mark img { width: 58px; height: 58px; display: block; border-radius: 16px; object-fit: cover; }
     .status { margin: 0 0 8px; color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
     .card h3 { margin: 0; font-size: 1.5rem; letter-spacing: -.035em; }
     .card-copy { margin: 10px 0 24px; color: var(--muted); line-height: 1.7; }
@@ -85,7 +83,7 @@
       </div>
       <div class="games">
         <article class="card">
-          <div class="game-mark" aria-hidden="true">🏙️</div>
+          <div class="game-mark" aria-hidden="true"><img src="AppIcon.png" alt="CraneDrop icon"></div>
           <p class="status">Build · Create · Relax</p>
           <h3>CraneDrop</h3>
           <p class="card-copy">Build a charming pixel-art city one building at a time in this city-building game for iOS.</p>
@@ -95,7 +93,7 @@
           </div>
         </article>
         <article class="card">
-          <div class="game-mark" aria-hidden="true">⚡</div>
+          <div class="game-mark" aria-hidden="true"><img src="icon.png" alt="NeonGlide icon"></div>
           <p class="status">Race · Dodge · Repeat</p>
           <h3>NeonGlide</h3>
           <p class="card-copy">Race through neon-lit courses, dodge obstacles, and chase the high score in this arcade game for iOS.</p>
@@ -105,7 +103,7 @@
           </div>
         </article>
         <article class="card">
-          <div class="game-mark" aria-hidden="true"><img src="puntiq-icon.png" alt="Puntiq pixel-art icon"></div>
+          <div class="game-mark" aria-hidden="true"><img src="icon-1024.png" alt="Puntiq pixel-art icon"></div>
           <p class="status">Maze · Chase · Escape</p>
           <h3>Puntiq</h3>
           <p class="card-copy">Eat every dot, dodge your pursuers, and escape each level in this retro pixel-art maze game with 20 handcrafted mazes.</p>
