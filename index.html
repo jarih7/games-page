@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10131f">
-  <meta name="description" content="The games of Jaroslav Hampejs: CraneDrop, NeonGlide, and more indie games to come.">
+  <meta name="description" content="The games of Jaroslav Hampejs: CraneDrop, NeonGlide, Puntiq, and more indie games to come.">
   <title>Games by Jaroslav Hampejs</title>
   <style>
     :root {
@@ -40,19 +40,20 @@
     h2 { margin: 0; font-size: clamp(1.5rem, 4vw, 2rem); letter-spacing: -.04em; }
     .section-note { margin: 0; color: var(--muted); font-size: .92rem; }
     .games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-    .card { display: flex; flex-direction: column; min-height: 295px; padding: 26px; border: 1px solid var(--line); border-radius: 20px; background: linear-gradient(145deg, #ffffff08, transparent 60%), var(--surface); }
+    .card { display: flex; flex-direction: column; min-height: 295px; padding: 26px; border: 1px solid var(--line); border-radius: 20px; background: linear-gradient(145deg, #ffffff08, transparent 55%), var(--surface); }
     .game-mark { display: grid; place-items: center; width: 58px; height: 58px; margin-bottom: 25px; border-radius: 16px; background: var(--surface-raised); font-size: 1.8rem; }
+    .game-mark img { width: 58px; height: 58px; display: block; border-radius: 16px; image-rendering: pixelated; }
     .card:nth-child(1) .game-mark { color: var(--accent); }
     .card:nth-child(2) .game-mark { color: var(--accent-2); }
     .status { margin: 0 0 8px; color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
     .card h3 { margin: 0; font-size: 1.5rem; letter-spacing: -.035em; }
     .card-copy { margin: 10px 0 24px; color: var(--muted); line-height: 1.7; }
     .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
-    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 10px 15px; border: 1px solid var(--line); border-radius: 10px; color: var(--text); font-size: .88rem; font-weight: 700; text-decoration: none; transition: transform .18s ease, border-color .18s ease, background .18s ease; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 10px 15px; border: 1px solid var(--line); border-radius: 10px; color: var(--text); font-weight: 760; text-decoration: none; transition: .18s ease; }
     .button:hover { transform: translateY(-2px); border-color: #68758f; background: #ffffff0a; }
     .button.primary { border-color: transparent; background: var(--accent); color: #172111; }
     .button.primary:hover { background: #bbf796; }
-    .contact { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 76px 0 64px; padding: clamp(24px, 5vw, 42px); border: 1px solid var(--line); border-radius: 20px; background: var(--surface); }
+    .contact { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 76px 0 64px; padding: clamp(24px, 5vw, 42px); border: 1px solid var(--line); border-radius: 20px; background: linear-gradient(120deg, #ffffff07, transparent); }
     .contact h2 { margin-bottom: 9px; }
     .contact p { margin: 0; color: var(--muted); line-height: 1.65; }
     .contact .button { flex-shrink: 0; }
@@ -101,6 +102,15 @@
           <div class="actions">
             <a class="button primary" href="https://apps.apple.com/us/app/neonglide/id6759180396" target="_blank" rel="noopener noreferrer">App Store</a>
             <a class="button" href="https://jarih7.github.io/neonglide-page/">Game info &amp; support</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="game-mark" aria-hidden="true"><img src="puntiq-icon.png" alt="Puntiq pixel-art icon"></div>
+          <p class="status">Maze · Chase · Escape</p>
+          <h3>Puntiq</h3>
+          <p class="card-copy">Eat every dot, dodge your pursuers, and escape each level in this retro pixel-art maze game with 20 handcrafted mazes.</p>
+          <div class="actions">
+            <a class="button" href="https://jarih7.github.io/puntiq-page/">Game info &amp; support</a>
           </div>
         </article>
       </div>
