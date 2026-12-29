@@ -6,6 +6,7 @@ A small, static portfolio page for my games. The site is plain HTML and CSS, so 
 
 - **CraneDrop** — [App Store](https://apps.apple.com/cz/app/cranedrop/id6836410339) · [game info and support](https://jarih7.github.io/cranedrop-page/)
 - **NeonGlide** — [App Store](https://apps.apple.com/us/app/neonglide/id6759180396) · [game info and support](https://jarih7.github.io/neonglide-page/)
+- **Blocky Bay** — Currently available through TestFlight
 
 Contact: [hampejsjaroslav@gmail.com](mailto:hampejsjaroslav@gmail.com)
 
